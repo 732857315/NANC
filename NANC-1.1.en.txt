@@ -1,4 +1,4 @@
-NANC-1.0  No Anthropic, No Claude
+NANC-1.1  No Anthropic, No Claude
 Supplemental Terms Excluding Anthropic and Claude-Related Parties
 
 1. Scope
@@ -8,6 +8,8 @@ Supplemental Terms Excluding Anthropic and Claude-Related Parties
 1.2 Covered Items are the works, projects, products, materials and services designated in the Base Agreement as subject to NANC. If no subset is specified, all items supplied under the Base Agreement are covered, including source code, binaries, hardware designs, documentation, research, datasets, models, weights, interfaces and deliverables. All copies, versions, forks and direct or indirect derivatives are Covered Items, at every generation.
 
 1.3 Derivatives include modifications, translations, ports, compilations, packages, adaptations, fine-tunes, distillations and combined products or services incorporating a Covered Item as a component. The combination as a whole must comply with NANC. An independent work that does not incorporate a Covered Item does not become a derivative merely by sharing a storage medium or communicating through a general-purpose protocol.
+
+1.4 Once a project adopts NANC, its entire history, current contents and future work are covered. This includes all code from the first commit onward, commits, branches, tags, merges, patches, snapshots, releases, builds, documentation, data and all subsequent new or rewritten code. No designation of a particular file, directory, version or date may exclude the rest of that project. Repository migration, splitting, merging, renaming or rebuilding history does not narrow the scope.
 
 2. Excluded Parties
 
@@ -25,6 +27,14 @@ Supplemental Terms Excluding Anthropic and Claude-Related Parties
 
 2.3 Work for an organization counts as its activity even when done with a personal account, on a personal device or at personal expense. Purely private conduct alone is not attributed to an employer. Individuals remain subject to Section 3.
 
+2.4 A "Related Non-Open AI or Project" must meet both of the following conditions.
+
+(a) It has a direct or indirect product or technical connection. This exists if a party in Section 2.2(a) develops, controls, operates or supplies it, or if it is developed specifically for such a party. It also exists if the AI or project is based on, embeds, integrates, calls or depends on Claude, or specifically supports training, adapting, accessing or running Claude.
+
+(b) It is not open source. For this provision, open source requires permission for anyone to use, study, modify and redistribute for any purpose, together with the complete source code or source materials needed to make changes in practice. AI also requires the relevant model parameters, training and runtime code and enough information about training data for a skilled person to build a substantially equivalent system. Free access, a public API, visible source code or downloadable weights alone do not establish open-source status.
+
+2.5 An organization's use of Claude in unrelated business does not by itself establish the connection in Section 2.4(a) for all its products. The organization itself remains subject to Section 2.2. Open-source status does not lift the restrictions on Excluded Parties or the prohibitions on using Anthropic tools and Claude.
+
 3. Restrictions on grants and conduct
 
 3.1 No Excluded Party may obtain or exercise any right in a Covered Item under the Base Agreement, including access, copying, use, modification, deployment, sale, distribution, sublicensing or receipt of services. This applies to commercial, noncommercial, internal and research purposes alike. The rights holder expressly reserves all rights it may lawfully reserve against scraping, indexing, text and data mining, model training and evaluation by or for Excluded Parties.
@@ -33,13 +43,19 @@ Supplemental Terms Excluding Anthropic and Claude-Related Parties
 
 3.3 No Adopter or Recipient may allow any Anthropic model, tool, service or crawler, or Claude, to read, receive, store or process any part of a Covered Item. Prohibited channels include pastes, uploads, prompts, logs, editor context, background indexing, automated reviews, agents, retrieval augmentation, vector representations, automatic routing and fallback. Prohibited purposes include inference, generation, training, fine-tuning, distillation and benchmarking. Zero retention, disabled training, transient processing and absence of human review create no exception.
 
+3.4 Adopters and Recipients must not directly or indirectly use or reference any part of a Related Non-Open AI or Project in a Covered Item or to develop, train, build, test, run, maintain, deliver or document it. The reverse also applies. No part of a Covered Item may be used or referenced in a Related Non-Open AI or Project or for any such activity on its behalf. Authorizing, arranging or assisting either direction is prohibited.
+
+3.5 Section 3.4 covers code and documentation references, excerpts, citations by hyperlink, dependency declarations, static or dynamic linking, plugins, SDKs, API calls, data imports, retrieval, training, distillation, evaluation and use of generated outputs. It applies even to a reference alone, without copying files, without a direct network connection or through an intermediary.
+
 4. Full text required with originals and every generation of derivatives
 
-4.1 Adopters and Recipients must attach the complete, unaltered NANC-1.0 text selected at first adoption to every Covered Item. It must stay with the original from adoption and with every derivative from creation. Internal copies and unpublished derivatives must also be kept with that text. Every agreement governing a Covered Item, including each amendment, renewal, replacement and downstream license, must expressly incorporate and attach that text and require every further Recipient to pass on the same duties without a limit on generations.
+4.1 Adopters and Recipients must attach the complete, unaltered NANC-1.1 text selected at first adoption to every Covered Item. It must stay with existing originals and derivatives from adoption and with new Covered Items from creation. Internal copies and unpublished derivatives must also be kept with that text. Every agreement governing a Covered Item, including each amendment, renewal, replacement and downstream license, must expressly incorporate and attach that text and require every further Recipient to pass on the same duties without a limit on generations.
 
 4.2 Source trees, installers, binary distributions, images, devices and other deliverables must include the full text in accompanying files or a readable legal notice. Websites, hosted services and APIs must present the full text before granting access and keep a downloadable copy available. A name, identifier, summary or external link alone is insufficient.
 
 4.3 Supply is permitted only if the Base Agreement allows it and all NANC requirements can be met. Before supply, prominently disclose the restrictions and require Recipients to accept the full text before exercising rights and to repeat this process on further supply. Before delivery, licensing or granting access to a specific party, also reasonably verify eligibility and obtain express acceptance. If these requirements cannot be met, do not supply. Attaching NANC grants no distribution rights and does not by itself require source disclosure.
+
+4.4 For pre-existing history, at adoption keep the full text with a verifiable inventory of historical coverage and supply both with the history. Maintain the inventory so that every historical version can be located using repositories, commit identifiers or resolvable ranges, branches, tags and archive identifiers. Original commits need not be rewritten. Each old commit, snapshot or build supplied separately thereafter must still carry the full text. A pointer to the latest branch is insufficient. New code is subject to this section from creation.
 
 5. No amendment, conflicting terms or circumvention
 
@@ -53,7 +69,11 @@ Supplemental Terms Excluding Anthropic and Claude-Related Parties
 
 6.1 Recipients must qualify both initially and throughout the exercise of their rights. If a Recipient becomes an Excluded Party or breaches NANC, its rights in Covered Items under the Base Agreement terminate immediately without notice to the extent permitted by law. Discontinuing Claude, changing entities or curing a breach does not automatically reinstate terminated rights.
 
-6.2 A party that loses eligibility or breaches NANC must immediately cease the affected use and supply, cut off noncompliant access under its control, promptly notify upstream providers and affected downstream parties, and return or delete relevant copies under its control. Copies whose retention is legally mandatory must be isolated and used only for that statutory purpose. An upstream breach alone does not terminate rights independently and lawfully acquired by compliant downstream parties. Accrued liability and duties to prevent continued violations survive termination.
+6.2 A party that loses eligibility or breaches NANC must immediately cease the affected use and supply, cut off noncompliant access under its control, promptly notify upstream providers and affected downstream parties, and return or delete copies under its control that it no longer has a right to hold. Copies whose retention is legally mandatory must be isolated and used only for that statutory purpose. An upstream breach alone does not terminate rights independently and lawfully acquired by compliant downstream parties. Accrued liability and duties to prevent continued violations survive termination.
+
+6.3 A party bound by NANC that commits any breach, including attempted or assisted circumvention, omission of required text or unauthorized use, reference or supply, must immediately and formally adopt and attach this version of NANC in full to each project involved in the breach as a whole and to every generation of its derivatives. This applies even if only part of the project was involved or it was not previously considered a derivative. The duty covers all past commits, current contents and future code under that party's control. Apply Sections 1 and 4 to all versions, deliverables and relevant agreements and provide upstream providers with a verifiable coverage inventory and remediation record.
+
+6.4 Section 6.3 is a separate, continuing remedy. It neither replaces cessation, notice, deletion or other obligations, nor legitimizes a breach or reinstates rights. Where the party lacks authority to relicense material or cannot lawfully attach NANC, it must not alter another party's license. It must cease the affected use and supply, isolate or remove conflicting material and refrain from resuming until it has lawful authority and meets every restriction. Remediation does not permit recreating or retaining unauthorized copies. Duties under Sections 4, 5 and 6 survive termination of the Base Agreement.
 
 7. Limits and priority
 
