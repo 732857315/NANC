@@ -1,0 +1,62 @@
+NANC-1.0  No Anthropic, No Claude
+Supplemental Terms Excluding Anthropic and Claude-Related Parties
+
+1. Scope
+
+1.1 These supplemental terms ("NANC") form part of the license, contract, terms of service or other agreement adopting them (the "Base Agreement"). An Adopter is a party that incorporates NANC into the Base Agreement. A Recipient is a person or organization that obtains or exercises rights, takes delivery or accesses a service under the Base Agreement. At each downstream transfer, the provider also assumes the duties of an Adopter.
+
+1.2 Covered Items are the works, projects, products, materials and services designated in the Base Agreement as subject to NANC. If no subset is specified, all items supplied under the Base Agreement are covered, including source code, binaries, hardware designs, documentation, research, datasets, models, weights, interfaces and deliverables. All copies, versions, forks and direct or indirect derivatives are Covered Items, at every generation.
+
+1.3 Derivatives include modifications, translations, ports, compilations, packages, adaptations, fine-tunes, distillations and combined products or services incorporating a Covered Item as a component. The combination as a whole must comply with NANC. An independent work that does not incorporate a Covered Item does not become a derivative merely by sharing a storage medium or communicating through a general-purpose protocol.
+
+2. Excluded Parties
+
+2.1 Claude includes the Claude family of models, Claude Code, the Claude API, other Claude products and tools, and their renamed, successor, fine-tuned, quantized or repackaged versions. This covers direct use and use through third-party clouds, proxies, plugins, routers or local deployments. Use of a Claude tool counts even when it is connected to another model.
+
+2.2 Each of the following is an Excluded Party.
+
+(a) Anthropic, PBC, its successors, transferees of its Claude business, and entities directly or indirectly controlling, controlled by or under common control with any of them. Control means the power to direct management or material policies through ownership, agreement or other means.
+
+(b) Any company, enterprise or other organization involved in developing, training, evaluating, maintaining, hosting, operating, supplying, reselling or distributing Claude.
+
+(c) Any company, enterprise or other organization that directly or indirectly buys, subscribes to, tries out, connects to, integrates, deploys or uses Claude in any business, project or department. Any one of these activities excludes the entire organization, whether paid or free, related or unrelated to a Covered Item, and regardless of the team involved. Purchased but unused seats and completed integrations that have never been invoked both count.
+
+(d) Any person or organization acting for, at the direction of or on behalf of a party above, including employees, agents, contractors and subcontractors at any tier, while acting in that capacity.
+
+2.3 Work for an organization counts as its activity even when done with a personal account, on a personal device or at personal expense. Purely private conduct alone is not attributed to an employer. Individuals remain subject to Section 3.
+
+3. Restrictions on grants and conduct
+
+3.1 No Excluded Party may obtain or exercise any right in a Covered Item under the Base Agreement, including access, copying, use, modification, deployment, sale, distribution, sublicensing or receipt of services. This applies to commercial, noncommercial, internal and research purposes alike. The rights holder expressly reserves all rights it may lawfully reserve against scraping, indexing, text and data mining, model training and evaluation by or for Excluded Parties.
+
+3.2 Neither an Adopter nor a Recipient may directly or indirectly supply Covered Items, accounts, keys or access to an Excluded Party, operate or process Covered Items on its behalf, or give it the benefit of their use through hosting, outsourcing, interfaces, delivery of results or any other means.
+
+3.3 No Adopter or Recipient may allow any Anthropic model, tool, service or crawler, or Claude, to read, receive, store or process any part of a Covered Item. Prohibited channels include pastes, uploads, prompts, logs, editor context, background indexing, automated reviews, agents, retrieval augmentation, vector representations, automatic routing and fallback. Prohibited purposes include inference, generation, training, fine-tuning, distillation and benchmarking. Zero retention, disabled training, transient processing and absence of human review create no exception.
+
+4. Full text required with originals and every generation of derivatives
+
+4.1 Adopters and Recipients must attach the complete, unaltered NANC-1.0 text selected at first adoption to every Covered Item. It must stay with the original from adoption and with every derivative from creation. Internal copies and unpublished derivatives must also be kept with that text. Every agreement governing a Covered Item, including each amendment, renewal, replacement and downstream license, must expressly incorporate and attach that text and require every further Recipient to pass on the same duties without a limit on generations.
+
+4.2 Source trees, installers, binary distributions, images, devices and other deliverables must include the full text in accompanying files or a readable legal notice. Websites, hosted services and APIs must present the full text before granting access and keep a downloadable copy available. A name, identifier, summary or external link alone is insufficient.
+
+4.3 Supply is permitted only if the Base Agreement allows it and all NANC requirements can be met. Before supply, prominently disclose the restrictions and require Recipients to accept the full text before exercising rights and to repeat this process on further supply. Before delivery, licensing or granting access to a specific party, also reasonably verify eligibility and obtain express acceptance. If these requirements cannot be met, do not supply. Attaching NANC grants no distribution rights and does not by itself require source disclosure.
+
+5. No amendment, conflicting terms or circumvention
+
+5.1 No modification of the adopted NANC text is permitted. Deletions, additions, rewrites, excerpts, replacements and concealment are prohibited. A translation, summary, different version or supposedly equivalent terms may not replace the adopted text. Only formatting changes that preserve wording, order, visibility and meaning are permitted. Explanations and translations must be separate and cannot alter the effect of the attached text.
+
+5.2 Adopters and Recipients must not draft, enter into, offer, invoke or enforce any term or arrangement intended to, or having the effect of, excluding, limiting, weakening, suspending or bypassing NANC. This includes priority clauses, exceptions, exemptions, waivers, separate licenses, dual licensing, sublicenses, side agreements, oral promises and platform terms. No consent, additional payment or unilateral notice may be used to lift these restrictions.
+
+5.3 Direct or indirect circumvention, attempts, instructions, assistance and arrangements are prohibited. Prohibited methods of circumvention include nominees, borrowed accounts, split transactions, changes of entity, rebranding, stripped notices, code splitting or recombination, format changes, relayed calls and third parties receiving or using an item on another's behalf. Actual conduct and effect govern regardless of labels, media, tiers or technical paths. Termination, rescission or replacement of the Base Agreement or republication of a Covered Item may not be used to escape Sections 4 and 5.
+
+6. Changes in eligibility and consequences of breach
+
+6.1 Recipients must qualify both initially and throughout the exercise of their rights. If a Recipient becomes an Excluded Party or breaches NANC, its rights in Covered Items under the Base Agreement terminate immediately without notice to the extent permitted by law. Discontinuing Claude, changing entities or curing a breach does not automatically reinstate terminated rights.
+
+6.2 A party that loses eligibility or breaches NANC must immediately cease the affected use and supply, cut off noncompliant access under its control, promptly notify upstream providers and affected downstream parties, and return or delete relevant copies under its control. Copies whose retention is legally mandatory must be isolated and used only for that statutory purpose. An upstream breach alone does not terminate rights independently and lawfully acquired by compliant downstream parties. Accrued liability and duties to prevent continued violations survive termination.
+
+7. Limits and priority
+
+7.1 NANC limits the scope of grants under the Base Agreement and creates contractual duties for parties bound by it. Other terms of the Base Agreement apply only to the extent consistent with NANC. In a conflict, NANC controls to the extent permitted by law. Where simultaneous compliance is impossible, the act may not be undertaken under the Base Agreement. NANC itself grants no right of use.
+
+7.2 NANC reaches only rights the parties control and duties they may lawfully assume. It does not retroactively revoke valid prior independent grants, alter third-party licenses for independent materials or exclude rights that cannot lawfully be excluded. If a provision is unenforceable, all independently enforceable provisions remain in force. The Base Agreement governs applicable law, dispute resolution and remedies to the extent consistent with NANC.
